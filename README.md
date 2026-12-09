@@ -17,7 +17,7 @@ Last verified against the live PoYo schema and pricing on **December 9, 2026**.
 - **Formats:** PNG or JPEG at 1K–4K (PNG by default); 8K is always JPEG
 - **Transparency:** `background: "transparent"` with `output_format: "png"` returns an RGBA PNG at 1K, 2K, or 4K
 - **Web search:** `enable_web_search: true` grounds the image in real-time search results
-- **Price:** 4 credits ($0.02) per image at 1K, 6 credits ($0.03) at 2K, 10 credits ($0.05) at 4K, and 30 credits ($0.15) at 8K
+- **Price:** 4 credits ($0.02) per image at 1K, 6 credits ($0.03) at 2K, 9 credits ($0.045) at 4K, and 18 credits ($0.09) at 8K
 
 ## Quickstart
 
@@ -67,8 +67,8 @@ Every file in [`payloads/`](payloads) is a complete request body with public inp
 | [`nano-banana-3-edit.json`](payloads/nano-banana-3-edit.json) | Edit, 1 reference image | `size` auto, 1K, JPEG | 4 ($0.02) |
 | [`nano-banana-3-mask-edit.json`](payloads/nano-banana-3-mask-edit.json) | Mask edit | 16:9, 2K, PNG | 6 ($0.03) |
 | [`nano-banana-3-transparent-png.json`](payloads/nano-banana-3-transparent-png.json) | Transparent mascot | 1:1, 2K, RGBA PNG | 6 ($0.03) |
-| [`nano-banana-3-8k.json`](payloads/nano-banana-3-8k.json) | 8K text-to-image | 16:9, 8K, JPEG | 30 ($0.15) |
-| [`nano-banana-3-banner-8x1.json`](payloads/nano-banana-3-banner-8x1.json) | Ultra-wide banner | 8:1, 4K, JPEG | 10 ($0.05) |
+| [`nano-banana-3-8k.json`](payloads/nano-banana-3-8k.json) | 8K text-to-image | 16:9, 8K, JPEG | 18 ($0.09) |
+| [`nano-banana-3-banner-8x1.json`](payloads/nano-banana-3-banner-8x1.json) | Ultra-wide banner | 8:1, 4K, JPEG | 9 ($0.045) |
 | [`nano-banana-3-web-search.json`](payloads/nano-banana-3-web-search.json) | Web-search grounding | `size` auto, 1K, PNG | 4 ($0.02) |
 
 The mask example uses [`base-room.png`](https://storage.poyo.ai/launch/nano-banana-3/base-room.png) as `image_urls[0]` and [`mask-vase.png`](https://storage.poyo.ai/launch/nano-banana-3/mask-vase.png) as the mask: the white area over the vase is repainted and the rest of the room is kept.
@@ -102,7 +102,7 @@ Billing is per image and depends on the output resolution. 1 credit = $0.005.
 
 | Resolution | 1K | 2K | 4K | 8K |
 | --- | --- | --- | --- | --- |
-| `nano-banana-3` | 4 credits ($0.02) | 6 credits ($0.03) | 10 credits ($0.05) | 30 credits ($0.15) |
+| `nano-banana-3` | 4 credits ($0.02) | 6 credits ($0.03) | 9 credits ($0.045) | 18 credits ($0.09) |
 
 The same prices apply to text-to-image, reference editing, and mask editing. Credits are charged only when the task succeeds. Confirm current prices on the [model page](https://poyo.ai/models/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api).
 
@@ -124,7 +124,7 @@ Treat `finished` and `failed` as terminal states. A finished task returns one fi
 
 ## FAQ
 
-**How much does the Nano Banana 3 API cost?** 4 credits ($0.02) per image at 1K, 6 credits ($0.03) at 2K, 10 credits ($0.05) at 4K, and 30 credits ($0.15) at 8K.
+**How much does the Nano Banana 3 API cost?** 4 credits ($0.02) per image at 1K, 6 credits ($0.03) at 2K, 9 credits ($0.045) at 4K, and 18 credits ($0.09) at 8K.
 
 **Do I need a separate model ID for editing or masks?** No. Add `image_urls`, and optionally `mask_url`, to a `nano-banana-3` request.
 
