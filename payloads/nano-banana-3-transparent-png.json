@@ -1,0 +1,10 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "A cheerful cartoon banana mascot wearing round sunglasses and sneakers, giving a thumbs up, clean vector-style 3D illustration, full body, isolated on a transparent background, no shadow on the ground.",
+    "size": "1:1",
+    "resolution": "2K",
+    "background": "transparent",
+    "output_format": "png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "Ultra-wide website hero banner: a panoramic sunrise over a misty mountain range with a winding river, warm orange and violet sky, cinematic landscape photography, no text.",
+    "size": "8:1",
+    "resolution": "4K",
+    "output_format": "jpeg"
+  }
+}

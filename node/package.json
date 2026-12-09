@@ -1,0 +1,8 @@
+{
+  "name": "poyo-nano-banana-3-api-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}

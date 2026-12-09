@@ -1,0 +1,10 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "A clean editorial weather forecast infographic card showing today's current weather forecast and temperature for Paris, France with crisp legible text",
+    "size": "auto",
+    "resolution": "1K",
+    "enable_web_search": true,
+    "output_format": "png"
+  }
+}

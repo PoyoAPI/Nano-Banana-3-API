@@ -1,0 +1,13 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "Replace the green vase and the pampas grass on the side table with a modern brass table lamp with a white linen drum shade, switched on and casting a warm glow on the wall. Keep the book and everything else exactly as it is.",
+    "image_urls": [
+      "https://storage.poyo.ai/launch/nano-banana-3/base-room.png"
+    ],
+    "mask_url": "https://storage.poyo.ai/launch/nano-banana-3/mask-vase.png",
+    "size": "16:9",
+    "resolution": "2K",
+    "output_format": "png"
+  }
+}

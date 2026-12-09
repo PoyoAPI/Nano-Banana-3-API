@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "Macro product photograph of an open luxury mechanical watch movement resting on dark slate: tiny steel gears, blued screws, red ruby jewels, engraved bridges with fine Geneva stripes, a brass balance wheel caught mid-swing, soft warm side light, every engraving and tooth sharp from edge to edge.",
+    "size": "16:9",
+    "resolution": "8K",
+    "output_format": "jpeg"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "Bright Scandinavian living room corner, natural window light: a light oak side table on the left holding a tall green ceramic vase with dried pampas grass, a grey linen sofa, a woven rug, a framed abstract print on a white wall, calm editorial interior photography.",
+    "size": "16:9",
+    "resolution": "2K",
+    "output_format": "png"
+  }
+}

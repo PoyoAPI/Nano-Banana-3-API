@@ -1,0 +1,12 @@
+{
+  "model": "nano-banana-3",
+  "input": {
+    "prompt": "Keep the room from image 1 exactly as it is, including the side table, the vase, the rug, and the window light. Change only the grey linen sofa to a deep green velvet sofa with two mustard-yellow cushions.",
+    "image_urls": [
+      "https://storage.poyo.ai/launch/nano-banana-3/base-room.png"
+    ],
+    "size": "auto",
+    "resolution": "1K",
+    "output_format": "jpeg"
+  }
+}
